@@ -1,0 +1,38 @@
+/* --- THE FARADAY BREAK (Global Lockdown) --- */
+.aletheia-lockdown {
+    filter: blur(8px) grayscale(100%) !important;
+    transition: filter 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    pointer-events: none;
+}
+
+/* --- THE ENTROPY PROTOCOL (Individual Tweet Handling) --- */
+
+/* The Dilution Spacer */
+.aletheia-diluted {
+    transition: margin-bottom 0.3s ease-out, filter 0.5s ease;
+    position: relative;
+}
+
+/* Visual Cooling: If voltage is high, we strip the color */
+.aletheia-cooled {
+    filter: grayscale(80%) sepia(10%) !important; 
+}
+
+/* The Marker: Tells user why there is a gap */
+.aletheia-marker {
+    position: absolute;
+    bottom: -30px; /* Sits in the gap */
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: 'Courier New', monospace;
+    font-size: 10px;
+    color: #888;
+    opacity: 0.6;
+    letter-spacing: 1px;
+    pointer-events: none;
+    white-space: nowrap;
+    z-index: 10;
+}
+
+/* --- THE WARNING OVERLAY (Shadow DOM Host) --- */
+/* (Styles injected via JS, but this placeholder reminds us) */

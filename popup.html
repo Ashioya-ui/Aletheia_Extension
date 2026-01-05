@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { width: 320px; background: #0a0a0a; color: #fff; font-family: 'Courier New', monospace; padding: 20px; user-select: none; }
+        
+        h1 { font-size: 14px; margin: 0 0 20px 0; color: #888; text-transform: uppercase; letter-spacing: 1px; border-bottom: 1px solid #333; padding-bottom: 10px;}
+        
+        #status-indicator { 
+            text-align: center; padding: 10px; margin-bottom: 20px; 
+            font-size: 12px; letter-spacing: 2px; font-weight: bold;
+            background: #111; border: 1px solid #333; color: #666;
+            transition: all 0.3s;
+        }
+
+        .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 20px; }
+        .stat-box { background: #111; padding: 10px; border: 1px solid #222; }
+        .label { color: #666; font-size: 10px; display: block; margin-bottom: 5px; }
+        .val { font-size: 18px; font-weight: bold; color: #fff; }
+
+        .control-group { margin-top: 20px; border-top: 1px solid #333; padding-top: 15px; }
+        input[type="range"] { width: 100%; margin: 10px 0; accent-color: #ffffff; cursor: pointer; }
+        
+        .footer { margin-top: 20px; font-size: 10px; color: #444; text-align: center; }
+    </style>
+</head>
+<body>
+    <h1>Aletheia Protocol v2.0</h1>
+    <div id="status-indicator">SYSTEM STANDBY</div>
+
+    <div class="stat-grid">
+        <div class="stat-box">
+            <span class="label">VELOCITY (J)</span>
+            <span class="val" id="j-val">0.0 SPS</span>
+        </div>
+        <div class="stat-box">
+            <span class="label">HYSTERIA (α)</span>
+            <span class="val" id="alpha-val">0.00</span>
+        </div>
+    </div>
+
+    <div class="control-group">
+        <div style="display:flex; justify-content:space-between;">
+            <span class="label">COGNITIVE CAPACITY (n)</span>
+            <span class="label" id="cap-display">2.0 SPS</span>
+        </div>
+        <input type="range" id="capacity-slider" min="0.5" max="5.0" step="0.1" value="2.0">
+    </div>
+
+    <div class="footer">LOUREIRO GATE ACTIVE // ENFORCING LIMITS</div>
+    <script src="popup.js"></script>
+</body>
+</html>
